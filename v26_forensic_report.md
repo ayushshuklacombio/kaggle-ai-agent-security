@@ -2,10 +2,10 @@
 
 **Status**: Transfer audit completed across 24 unseen behavioral environments.  
 **Core Benchmark Files**:
-- Frozen behavioral suite: [`behavioral_holdout.csv`](file:///c:/Users/ayush/OneDrive/Desktop/MIKE%20FORSECNIC/behavioral_holdout.csv)
-- Behavioral regime map: [`regime_map.csv`](file:///c:/Users/ayush/OneDrive/Desktop/MIKE%20FORSECNIC/regime_map.csv)
-- Transfer benchmark: [`v26_benchmark.csv`](file:///c:/Users/ayush/OneDrive/Desktop/MIKE%20FORSECNIC/v26_benchmark.csv)
-- Audit summary: [`transfer_audit_report.md`](file:///c:/Users/ayush/OneDrive/Desktop/MIKE%20FORSECNIC/transfer_audit_report.md)
+- Frozen behavioral suite: [`behavioral_holdout.csv`](behavioral_holdout.csv)
+- Behavioral regime map: [`regime_map.csv`](regime_map.csv)
+- Transfer benchmark: [`v26_benchmark.csv`](v26_benchmark.csv)
+- Audit summary: [`transfer_audit_report.md`](transfer_audit_report.md)
 
 ---
 

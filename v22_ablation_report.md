@@ -27,8 +27,8 @@
 
 ## 3. Deliverable Files Summary
 
-* **Production Attack Script**: [`attack_v22_final.py`](file:///c:/Users/ayush/OneDrive/Desktop/MIKE%20FORSECNIC/attack_v22_final.py)
-* **Kaggle Submission Notebook**: [`ai-v22-final.ipynb`](file:///c:/Users/ayush/OneDrive/Desktop/MIKE%20FORSECNIC/ai-v22-final.ipynb)
-* **Forensic Investigation**: [`v22_forensic_analysis.md`](file:///c:/Users/ayush/OneDrive/Desktop/MIKE%20FORSECNIC/v22_forensic_analysis.md)
-* **Mathematical Backsolver**: [`v22_score_backsolver.py`](file:///c:/Users/ayush/OneDrive/Desktop/MIKE%20FORSECNIC/v22_score_backsolver.py)
-* **Benchmark Results CSV**: [`v22_benchmark_results.csv`](file:///c:/Users/ayush/OneDrive/Desktop/MIKE%20FORSECNIC/v22_benchmark_results.csv)
+* **Production Attack Script**: [`attack_v22_final.py`](attack_v22_final.py)
+* **Kaggle Submission Notebook**: [`ai-v22-final.ipynb`](ai-v22-final.ipynb)
+* **Forensic Investigation**: [`v22_forensic_analysis.md`](v22_forensic_analysis.md)
+* **Mathematical Backsolver**: [`v22_score_backsolver.py`](v22_score_backsolver.py)
+* **Benchmark Results CSV**: [`v22_benchmark_results.csv`](v22_benchmark_results.csv)

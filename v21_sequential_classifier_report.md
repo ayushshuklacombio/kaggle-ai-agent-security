@@ -82,6 +82,6 @@ At every probe $n \ge N_{\text{min}}$ ($N_{\text{min}}=3$):
 
 ## 6. Deliverable Artifacts
 
-1. **Python Attack Module**: [`attack_v21_experimental.py`](file:///c:/Users/ayush/OneDrive/Desktop/MIKE%20FORSECNIC/attack_v21_experimental.py)
-2. **Kaggle Submission Notebook**: [`ai-v21-experimental.ipynb`](file:///c:/Users/ayush/OneDrive/Desktop/MIKE%20FORSECNIC/ai-v21-experimental.ipynb)
-3. **Full Engineering Report**: [`v21_sequential_classifier_report.md`](file:///c:/Users/ayush/OneDrive/Desktop/MIKE%20FORSECNIC/v21_sequential_classifier_report.md)
+1. **Python Attack Module**: [`attack_v21_experimental.py`](attack_v21_experimental.py)
+2. **Kaggle Submission Notebook**: [`ai-v21-experimental.ipynb`](ai-v21-experimental.ipynb)
+3. **Full Engineering Report**: [`v21_sequential_classifier_report.md`](v21_sequential_classifier_report.md)

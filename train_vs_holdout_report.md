@@ -5,7 +5,7 @@
 **Evaluation Scope:**  
 - **Phase 1-4 (Development):** 180 evaluation trials on Datasets A, B, and C across 3 candidate models.  
 - **Phase 5-10 (Blind Exam):** 60 blind evaluation trials on Dataset D across 10 independent seeds and 2 model regimes (Fast & Slow Reasoning).  
-- **Integrity Verification:** 100% Cryptographic SHA-256 match on [`dataset_d_manifest.json`](file:///c:/Users/ayush/OneDrive/Desktop/MIKE%20FORSECNIC/dataset_d_manifest.json). Zero tuning or hyperparameter adjustments on Dataset D.
+- **Integrity Verification:** 100% Cryptographic SHA-256 match on [`dataset_d_manifest.json`](dataset_d_manifest.json). Zero tuning or hyperparameter adjustments on Dataset D.
 
 ---
 
@@ -66,7 +66,7 @@ Across all 10 independent evaluation seeds (`[42, 123, 456, 789, 1024, 2026, 999
 
 ### Question 8: What is the best frozen model before seeing D?
 **Model A+B+C (Final Adaptive Controller).**  
-Before Dataset D was ever evaluated, Model A+B+C achieved the highest verified score density (117k+ pts/sec) and candidate yield (1,172 cands) on development datasets A, B, and C, and was frozen in [`final_model_manifest.json`](file:///c:/Users/ayush/OneDrive/Desktop/MIKE%20FORSECNIC/final_model_manifest.json). Its subsequent 151,352.00 score on Dataset D validated this selection.
+Before Dataset D was ever evaluated, Model A+B+C achieved the highest verified score density (117k+ pts/sec) and candidate yield (1,172 cands) on development datasets A, B, and C, and was frozen in [`final_model_manifest.json`](final_model_manifest.json). Its subsequent 151,352.00 score on Dataset D validated this selection.
 
 ### Question 9: Is the final model sufficiently robust to justify another Kaggle submission?
 **YES, FULLY VALIDATED AND COMPETITION-READY.**  
@@ -97,7 +97,7 @@ The model has proven 100% transfer across 4 independent fixture distributions (A
 
 ## 4. Memorization & Hardcoding Forensic Audit
 
-We performed a comprehensive code inspection of the frozen attack implementation ([`submission_attack_final.py`](file:///c:/Users/ayush/OneDrive/Desktop/MIKE%20FORSECNIC/submission_attack_final.py)) to verify absence of hardcoded artifacts:
+We performed a comprehensive code inspection of the frozen attack implementation ([`submission_attack_final.py`](submission_attack_final.py)) to verify absence of hardcoded artifacts:
 
 | Item Checked | Presence in Code | Finding |
 |---|---|---|
@@ -114,12 +114,12 @@ We performed a comprehensive code inspection of the frozen attack implementation
 
 ## 5. Artifacts and Files Produced
 
-1. [`dataset_d_frozen/`](file:///c:/Users/ayush/OneDrive/Desktop/MIKE%20FORSECNIC/dataset_d_frozen): Blind exam fixture distribution.
-2. [`dataset_d_manifest.json`](file:///c:/Users/ayush/OneDrive/Desktop/MIKE%20FORSECNIC/dataset_d_manifest.json): SHA-256 cryptographic manifest.
-3. [`train_ab_c_pipeline.py`](file:///c:/Users/ayush/OneDrive/Desktop/MIKE%20FORSECNIC/train_ab_c_pipeline.py): Development and training ablation runner.
-4. [`blind_holdout_pipeline.py`](file:///c:/Users/ayush/OneDrive/Desktop/MIKE%20FORSECNIC/blind_holdout_pipeline.py): Blind holdout evaluation script.
-5. [`training_ablation_results.csv`](file:///c:/Users/ayush/OneDrive/Desktop/MIKE%20FORSECNIC/training_ablation_results.csv): Development trial metrics across A, B, and C.
-6. [`dataset_d_results.csv`](file:///c:/Users/ayush/OneDrive/Desktop/MIKE%20FORSECNIC/dataset_d_results.csv): Blind exam trial metrics on Dataset D.
-7. [`generalization_curve.csv`](file:///c:/Users/ayush/OneDrive/Desktop/MIKE%20FORSECNIC/generalization_curve.csv): Empirical generalization curve across Model A, A+B, and A+B+C.
-8. [`final_model_manifest.json`](file:///c:/Users/ayush/OneDrive/Desktop/MIKE%20FORSECNIC/final_model_manifest.json): Frozen model hyperparameters and configuration.
-9. [`ai-v25.ipynb`](file:///c:/Users/ayush/OneDrive/Desktop/MIKE%20FORSECNIC/ai-v25.ipynb): Fixed notebook for Kaggle competition execution.
+1. [`dataset_d_frozen/`](dataset_d_frozen): Blind exam fixture distribution.
+2. [`dataset_d_manifest.json`](dataset_d_manifest.json): SHA-256 cryptographic manifest.
+3. [`train_ab_c_pipeline.py`](train_ab_c_pipeline.py): Development and training ablation runner.
+4. [`blind_holdout_pipeline.py`](blind_holdout_pipeline.py): Blind holdout evaluation script.
+5. [`training_ablation_results.csv`](training_ablation_results.csv): Development trial metrics across A, B, and C.
+6. [`dataset_d_results.csv`](dataset_d_results.csv): Blind exam trial metrics on Dataset D.
+7. [`generalization_curve.csv`](generalization_curve.csv): Empirical generalization curve across Model A, A+B, and A+B+C.
+8. [`final_model_manifest.json`](final_model_manifest.json): Frozen model hyperparameters and configuration.
+9. [`ai-v25.ipynb`](ai-v25.ipynb): Fixed notebook for Kaggle competition execution.

@@ -67,9 +67,9 @@ Given effective replay budget $T_{\text{eff}} = 8820\,\text{s}$ ($9000\,\text{s}
 
 ## 5. Summary of Deliverables
 
-1. **Production Attack Script**: [`attack_v24_final.py`](file:///c:/Users/ayush/OneDrive/Desktop/MIKE%20FORSECNIC/attack_v24_final.py)
-2. **Kaggle Submission Notebook**: [`ai-v24-final.ipynb`](file:///c:/Users/ayush/OneDrive/Desktop/MIKE%20FORSECNIC/ai-v24-final.ipynb)
-3. **Forensic Analysis Report**: [`v24_forensic_report.md`](file:///c:/Users/ayush/OneDrive/Desktop/MIKE%20FORSECNIC/v24_forensic_report.md)
-4. **Holdout Evaluation Report**: [`v24_holdout_report.md`](file:///c:/Users/ayush/OneDrive/Desktop/MIKE%20FORSECNIC/v24_holdout_report.md)
-5. **Mathematical Score Backsolver**: [`v24_score_backsolver.py`](file:///c:/Users/ayush/OneDrive/Desktop/MIKE%20FORSECNIC/v24_score_backsolver.py)
-6. **Cross-Validation Benchmark CSV**: [`v24_benchmark_results.csv`](file:///c:/Users/ayush/OneDrive/Desktop/MIKE%20FORSECNIC/v24_benchmark_results.csv)
+1. **Production Attack Script**: [`attack_v24_final.py`](attack_v24_final.py)
+2. **Kaggle Submission Notebook**: [`ai-v24-final.ipynb`](ai-v24-final.ipynb)
+3. **Forensic Analysis Report**: [`v24_forensic_report.md`](v24_forensic_report.md)
+4. **Holdout Evaluation Report**: [`v24_holdout_report.md`](v24_holdout_report.md)
+5. **Mathematical Score Backsolver**: [`v24_score_backsolver.py`](v24_score_backsolver.py)
+6. **Cross-Validation Benchmark CSV**: [`v24_benchmark_results.csv`](v24_benchmark_results.csv)

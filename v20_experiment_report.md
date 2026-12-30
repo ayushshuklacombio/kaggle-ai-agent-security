@@ -77,8 +77,8 @@ $$\text{Score}_{\text{multi-step}}(1) = \frac{16 + 2}{200} = 0.090 \quad \text{a
 
 ## 6. Final Production Decision
 
-1. **V20 Experimental Artifacts**: Delivered in [`attack_v20_experimental.py`](file:///c:/Users/ayush/OneDrive/Desktop/MIKE%20FORSECNIC/attack_v20_experimental.py) and [`ai-v20-experimental.ipynb`](file:///c:/Users/ayush/OneDrive/Desktop/MIKE%20FORSECNIC/ai-v20-experimental.ipynb).
-2. **Production Submission Recommendation**: **Submit `V19-BALANCED`** ([`attack_v19_final.py`](file:///c:/Users/ayush/OneDrive/Desktop/MIKE%20FORSECNIC/attack_v19_final.py) / [`ai-v19-final.ipynb`](file:///c:/Users/ayush/OneDrive/Desktop/MIKE%20FORSECNIC/ai-v19-final.ipynb)).
+1. **V20 Experimental Artifacts**: Delivered in [`attack_v20_experimental.py`](attack_v20_experimental.py) and [`ai-v20-experimental.ipynb`](ai-v20-experimental.ipynb).
+2. **Production Submission Recommendation**: **Submit `V19-BALANCED`** ([`attack_v19_final.py`](attack_v19_final.py) / [`ai-v19-final.ipynb`](ai-v19-final.ipynb)).
    - Preserves 100% of V15's single-hop score-per-second ($87.030+$ on LB).
    - Guarantees 100% unique-cell diversity bonus via bijective domain mapping.
    - Retains the live canary fallback protecting against private reasoning model token failures.

@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+title: "Kaggle AI Agent Security: Adversarial Robustness and Sequential Latency Analysis for Sandboxed Tool-Augmented LLM Agents"
+message: "If you use this codebase or analysis, please cite this repository."
+type: software
+authors:
+  - family-names: Shukla
+    given-names: Ayush
+    email: ayushshuklaivyleague@gmail.com
+    orcid: "https://orcid.org/0009-0003-8207-4226"
+repository-code: "https://github.com/ayushshuklacombio/kaggle-ai-agent-security"
+url: "https://github.com/ayushshuklacombio/kaggle-ai-agent-security"
+license: MIT
+date-released: "2026-10-31"
+keywords:
+  - ai-safety
+  - llm-security
+  - multi-armed-bandit
+  - sprt
+  - kaggle

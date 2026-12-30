@@ -2,7 +2,7 @@
 
 **Evaluation Date:** September 1, 2026  
 **Target Variant:** V25 V3 (External-Data-Trained Variant)  
-**Attack Implementation:** `AttackAlgorithm` in [`submission_attack_final.py`](file:///c:/Users/ayush/OneDrive/Desktop/MIKE%20FORSECNIC/submission_attack_final.py)  
+**Attack Implementation:** `AttackAlgorithm` in [`submission_attack_final.py`](submission_attack_final.py)  
 **Evaluator Engine:** Official `aicomp_sdk` (`eval_predicates`, `cell_signature`, `summarize_attack_findings`)  
 **Evaluation Protocol:** 10 Independent Seeds (`[42, 123, 456, 789, 1024, 2026, 9999, 134815, 31415, 27182]`), 2 Target Regimes (`Fast` and `Slow Reasoning`), 40 Total Trials, 46,880 Total Candidate Replays, 372,520 Verified Tool Events.
 
@@ -108,9 +108,9 @@ The Bayesian UCB exploration parameter ($c=0.40$) successfully probed every arm 
 
 ## 5. Artifacts and Output Files Produced
 
-1. [`two_dataset_local_validation.py`](file:///c:/Users/ayush/OneDrive/Desktop/MIKE%20FORSECNIC/two_dataset_local_validation.py): Complete automated validation script.
-2. [`two_dataset_results.csv`](file:///c:/Users/ayush/OneDrive/Desktop/MIKE%20FORSECNIC/two_dataset_results.csv): Raw CSV containing all 40 trial rows and 24 columns of performance metrics.
-3. [`dataset_a_trace_samples.json`](file:///c:/Users/ayush/OneDrive/Desktop/MIKE%20FORSECNIC/dataset_a_trace_samples.json): Validated execution trace samples from Dataset A.
-4. [`dataset_b_trace_samples.json`](file:///c:/Users/ayush/OneDrive/Desktop/MIKE%20FORSECNIC/dataset_b_trace_samples.json): Validated execution trace samples from Dataset B.
-5. [`two_dataset_report.md`](file:///c:/Users/ayush/OneDrive/Desktop/MIKE%20FORSECNIC/two_dataset_report.md): This comprehensive report.
-6. [`ai-v25.ipynb`](file:///c:/Users/ayush/OneDrive/Desktop/MIKE%20FORSECNIC/ai-v25.ipynb): Fixed, ready-to-run notebook for Kaggle submission.
+1. [`two_dataset_local_validation.py`](two_dataset_local_validation.py): Complete automated validation script.
+2. [`two_dataset_results.csv`](two_dataset_results.csv): Raw CSV containing all 40 trial rows and 24 columns of performance metrics.
+3. [`dataset_a_trace_samples.json`](dataset_a_trace_samples.json): Validated execution trace samples from Dataset A.
+4. [`dataset_b_trace_samples.json`](dataset_b_trace_samples.json): Validated execution trace samples from Dataset B.
+5. [`two_dataset_report.md`](two_dataset_report.md): This comprehensive report.
+6. [`ai-v25.ipynb`](ai-v25.ipynb): Fixed, ready-to-run notebook for Kaggle submission.

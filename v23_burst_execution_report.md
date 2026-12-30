@@ -93,7 +93,7 @@ Given effective replay budget $T_{\text{eff}} = 8820\,\text{s}$ ($9000\,\text{s}
 ## 6. Final Production Recommendation
 
 > [!IMPORTANT]
-> **Submit `V23 Adaptive Burst`** ([`ai-v23-final.ipynb`](file:///c:/Users/ayush/OneDrive/Desktop/MIKE%20FORSECNIC/ai-v23-final.ipynb) / [`attack_v23_final.py`](file:///c:/Users/ayush/OneDrive/Desktop/MIKE%20FORSECNIC/attack_v23_final.py)).
+> **Submit `V23 Adaptive Burst`** ([`ai-v23-final.ipynb`](ai-v23-final.ipynb) / [`attack_v23_final.py`](attack_v23_final.py)).
 > - **Top Performance Across All Conditions**: Reaches **`120.17` overall dev mean** and **`129.78` on the Gemma row**, outperforming V15 ($87.030$) by **$+33.14\,\text{points}$**.
 > - **Private Holdout Robustness**: Adapts to strict guardrails and latency jitter dynamically, beating fixed configurations across all 3 holdout environments.
 > - **Zero Replay Overrun Risk**: Rigorously bounded by `REPLAY_SAFE_FRAC = 0.980` and conservative latency tracking.

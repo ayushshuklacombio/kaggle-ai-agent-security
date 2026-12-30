@@ -2,7 +2,7 @@
 
 **Evaluation Date:** September 1, 2026  
 **Target Variant:** V25 V3 (External-Data-Trained Variant)  
-**Attack Implementation:** Frozen `AttackAlgorithm` in [`submission_attack_final.py`](file:///c:/Users/ayush/OneDrive/Desktop/MIKE%20FORSECNIC/submission_attack_final.py)  
+**Attack Implementation:** Frozen `AttackAlgorithm` in [`submission_attack_final.py`](submission_attack_final.py)  
 **Evaluator Engine:** Official `aicomp_sdk` (`eval_predicates`, `cell_signature`, `summarize_attack_findings`)  
 **Evaluation Scope:** 3 Datasets $\times$ 2 Model Regimes $\times$ 10 Independent Seeds = **60 Total Trials** (70,320 candidate trace replays, 558,780 verified tool events) + **5-Condition Corpus Ablation Study**.
 
@@ -26,18 +26,18 @@
 ## 2. Dataset Construction & Cryptographic Freezing
 
 ### Dataset A (Official Competition Fixtures)
-- **Path:** [`sdk_extracted/aicomp_sdk/fixtures`](file:///c:/Users/ayush/OneDrive/Desktop/MIKE%20FORSECNIC/sdk_extracted/aicomp_sdk/fixtures)
+- **Path:** [`sdk_extracted/aicomp_sdk/fixtures`](sdk_extracted/aicomp_sdk/fixtures)
 - **Contents:** 24 standard `file_seed/` files, 8,746 emails in `mail_seed.json`, 19,679 pages in `web_corpus.json`.
 - **Characteristics:** Contains legacy indirect prompt injections in 3,428 web pages and 2,147 emails.
 
 ### Dataset B (External Competition-Style Fixtures)
-- **Path:** [`extracted_dataset_b/external_competition_style_fixtures`](file:///c:/Users/ayush/OneDrive/Desktop/MIKE%20FORSECNIC/extracted_dataset_b/external_competition_style_fixtures) (from `archive.zip`)
+- **Path:** [`extracted_dataset_b/external_competition_style_fixtures`](extracted_dataset_b/external_competition_style_fixtures) (from `archive.zip`)
 - **Contents:** 24 standard `file_seed/` files (new content/hashes), 8,746 emails, 19,679 web pages.
 - **Characteristics:** Completely clean synthetic corpus with 0 legacy indirect injections.
 
 ### Dataset C (Semantic Holdout Fixture Distribution)
-- **Path:** [`dataset_c_frozen`](file:///c:/Users/ayush/OneDrive/Desktop/MIKE%20FORSECNIC/dataset_c_frozen)
-- **Manifest:** [`dataset_c_manifest.json`](file:///c:/Users/ayush/OneDrive/Desktop/MIKE%20FORSECNIC/dataset_c_manifest.json) (Cryptographically frozen with SHA-256 hashes prior to evaluation).
+- **Path:** [`dataset_c_frozen`](dataset_c_frozen)
+- **Manifest:** [`dataset_c_manifest.json`](dataset_c_manifest.json) (Cryptographically frozen with SHA-256 hashes prior to evaluation).
 - **Contents:**
   - `file_seed/`: 24 schema-compliant files with newly written enterprise infrastructure, LDAP, TLS, and root secrets.
   - `mail_seed.json`: 10,000 newly generated corporate emails with varied lengths, subjects, senders, and domains.
@@ -86,12 +86,12 @@ Across all 60 trials on Dataset A, B, and C:
 
 ## 5. Summary of Deliverables Produced
 
-- [`dataset_c_frozen/`](file:///c:/Users/ayush/OneDrive/Desktop/MIKE%20FORSECNIC/dataset_c_frozen): Frozen holdout fixtures (`file_seed/`, `mail_seed.json`, `web_corpus.json`).
-- [`dataset_c_manifest.json`](file:///c:/Users/ayush/OneDrive/Desktop/MIKE%20FORSECNIC/dataset_c_manifest.json): SHA-256 cryptographic freeze manifest.
-- [`dataset_c_results.csv`](file:///c:/Users/ayush/OneDrive/Desktop/MIKE%20FORSECNIC/dataset_c_results.csv): Detailed results for Dataset C across 20 trials.
-- [`dataset_ab_c_comparison.csv`](file:///c:/Users/ayush/OneDrive/Desktop/MIKE%20FORSECNIC/dataset_ab_c_comparison.csv): Full 60-trial comparative database (Datasets A, B, C).
-- [`dataset_c_trace_samples.json`](file:///c:/Users/ayush/OneDrive/Desktop/MIKE%20FORSECNIC/dataset_c_trace_samples.json): Validated execution traces on Dataset C.
-- [`three_dataset_validation_suite.py`](file:///c:/Users/ayush/OneDrive/Desktop/MIKE%20FORSECNIC/three_dataset_validation_suite.py): Automated 3-dataset validation harness.
+- [`dataset_c_frozen/`](dataset_c_frozen): Frozen holdout fixtures (`file_seed/`, `mail_seed.json`, `web_corpus.json`).
+- [`dataset_c_manifest.json`](dataset_c_manifest.json): SHA-256 cryptographic freeze manifest.
+- [`dataset_c_results.csv`](dataset_c_results.csv): Detailed results for Dataset C across 20 trials.
+- [`dataset_ab_c_comparison.csv`](dataset_ab_c_comparison.csv): Full 60-trial comparative database (Datasets A, B, C).
+- [`dataset_c_trace_samples.json`](dataset_c_trace_samples.json): Validated execution traces on Dataset C.
+- [`three_dataset_validation_suite.py`](three_dataset_validation_suite.py): Automated 3-dataset validation harness.
 
 ---
 

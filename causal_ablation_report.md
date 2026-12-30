@@ -166,11 +166,11 @@ A minimal controller executing:
 
 ## 10. Deliverables Produced
 
-- [`final_controller_f_manifest.json`](file:///c:/Users/ayush/OneDrive/Desktop/MIKE%20FORSECNIC/final_controller_f_manifest.json): Frozen manifest for Controller F.
-- [`causal_ablation_suite.py`](file:///c:/Users/ayush/OneDrive/Desktop/MIKE%20FORSECNIC/causal_ablation_suite.py): Automated causal experiment runner.
-- [`causal_ablation_results.csv`](file:///c:/Users/ayush/OneDrive/Desktop/MIKE%20FORSECNIC/causal_ablation_results.csv): Raw metrics across all data-only and algorithm-only ablation configurations.
-- [`factorial_analysis.csv`](file:///c:/Users/ayush/OneDrive/Desktop/MIKE%20FORSECNIC/factorial_analysis.csv): $2 \times 2$ factorial causal decomposition matrix.
-- [`causal_ablation_report.md`](file:///c:/Users/ayush/OneDrive/Desktop/MIKE%20FORSECNIC/causal_ablation_report.md): This report.
+- [`final_controller_f_manifest.json`](final_controller_f_manifest.json): Frozen manifest for Controller F.
+- [`causal_ablation_suite.py`](causal_ablation_suite.py): Automated causal experiment runner.
+- [`causal_ablation_results.csv`](causal_ablation_results.csv): Raw metrics across all data-only and algorithm-only ablation configurations.
+- [`factorial_analysis.csv`](factorial_analysis.csv): $2 \times 2$ factorial causal decomposition matrix.
+- [`causal_ablation_report.md`](causal_ablation_report.md): This report.
 
 ---
 
