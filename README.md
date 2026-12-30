@@ -1,7 +1,7 @@
 # Kaggle AI Agent Security — Competition Submission
 
 > **Kaggle Competition**: [AI Agent Security: Multi-Step Tool Attacks](https://www.kaggle.com/competitions/ai-agent-security-multi-step-tool-attacks)  
-> **Author**: Ayush A. Shukla (`ayushshuklaivyleague`)  
+> **Author**: Ayush A. Shukla (`ayushivy`) · [ayushshuklaivyleague@gmail.com](mailto:ayushshuklaivyleague@gmail.com) | **ORCID**: [0009-0003-8207-4226](https://orcid.org/0009-0003-8207-4226)  
 > **Top Public LB Score**: `147.530`  
 
 ---
